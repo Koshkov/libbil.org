@@ -13,19 +13,18 @@
     <body>
 	<site-header></site-header>
     <main>
-        <section class="libbil_modules">
-            <a class="libbil_module" href="shelflister/index.html">
-                <section class="libbil_module_header">
-                    <h2>Shelflister</h2>
-                </section>
-                <section class="libbil_module_body">
-                    <p>
-						Learn how to order LC Callnumbers with this simple game!
-					</p>
-                </section>
-            </a>
-        </section>
+        <libbil-module>
+            <template>
+                {
+                    "routes" : [
+                        { "title": "Shelflister", "href": "shelflister", "desc": "Learn how to order LC Callnumbers with this simple game!" },
+                        { "title": "Cutter", "href": "cutter", "desc": "Learn how to Cutter words using random last names!" }
+                    ]
+                }
+            </template>
+        </libbil-module>
     </main>
 	<site-footer></site-footer>
+	<script src="js/libbil-module.js"></script>
     </body>
 </html>

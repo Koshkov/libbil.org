@@ -87,40 +87,6 @@ button:hover{
     box-shadow: none;
 }
 
-.libbil_modules{
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    margin: 1em;
-
-    h2,p{
-        margin: 0em;
-    }
-
-    a.libbil_module {
-        text-decoration: none;
-        color: var(--foreground);
-        border: var(--border);
-        box-shadow: var(--box-shadow);
-        border-radius: var(--br);
-        width: 100%; height: 100%;
-        transition: ease-in-out 0.5s;
-    }
-
-    a.libbil_module:hover{
-        box-shadow: none;
-    }
-
-    .libbil_module_header{
-        padding: 0.25em;
-        border-bottom: var(--border);
-        background-color: var(--primary);
-    }
-
-    .libbil_module_body{
-        padding: 0.25em;
-    }
-}
-
 #shelf_list {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
