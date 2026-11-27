@@ -51,7 +51,7 @@ function write(){
     var shelf = document.getElementById("shelf_list");
     let text = "";
     for(let i = 0; i < lcc.length; i++){
-        //text += "<shelf-item>"+lcc[i]+"</self-item>";
+		//text += "<shelf-item>"+lcc[i]+"</self-item>";
         let code = lcc[i].split(" ");
         text+="<div><div class='spine'>"+i+"<div class='label'>";
         for(let j = 0; j < code.length; j++){
