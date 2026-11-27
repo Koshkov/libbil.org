@@ -1,7 +1,3 @@
-//const libbil_module = document.createElement('template');
-
-//libbil_module.innerHTML = ``
-
 class libbilModule extends HTMLElement {
     #shadow;
     #data; 
@@ -64,8 +60,6 @@ class libbilModule extends HTMLElement {
                     padding: 0.25em;
                     border-bottom: var(--border);
                     background-color: var(--primary);
-
-            
                 }
             }
         </style>
@@ -86,5 +80,3 @@ class libbilModule extends HTMLElement {
     }
 }
 customElements.define('libbil-module', libbilModule)
-
-
