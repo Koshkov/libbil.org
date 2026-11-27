@@ -141,3 +141,7 @@ input[type=text],input[type=text]:focus {
         font-size: 3em;
     }
 }
+.gcse-searchresults{
+    max-width: 75vw;
+    overflow: auto;
+}
