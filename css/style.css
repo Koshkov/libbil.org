@@ -64,7 +64,6 @@ details{
         min-width: 50vw;
     }
 
-    background-color: var(--background);
     border: var(--border);
     margin: 0.25em;
     padding: 0.5em;
@@ -140,8 +139,4 @@ input[type=text],input[type=text]:focus {
     p{
         font-size: 3em;
     }
-}
-.gcse-searchresults{
-    max-width: 75vw;
-    overflow: auto;
 }
