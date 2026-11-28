@@ -1,0 +1,20 @@
+
+{
+    "listservs":[
+        {
+            "owner":"British Columbia Library Association",
+            "url":"https://partnershipjobs.ca",
+            "scope": ["LB","AR"]
+        },
+        {
+            "owner":"McGill School of Information Studies",
+            "url":"https://www.mcgill.ca/sis/careers/students/mailinglist",
+            "scope":["LB","AR","RM","KM"]
+        },
+        {
+            "owner":"",
+            "url":"",
+            "scope":[]
+        }
+    ]
+}
