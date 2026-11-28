@@ -11,9 +11,11 @@
             "scope":["LB","AR","RM","KM"]
         },
         {
-            "owner":"",
-            "url":"",
-            "scope":[]
+            "owner": "ARLIS-Canada",
+            "url":"https://canada.arlisna.hcommons.org/arlis-canada-listserv/",
+            "scope": ["AR"]
         }
     ]
 }
+
+ 

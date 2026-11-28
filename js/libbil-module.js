@@ -1,30 +1,28 @@
 class libbilModule extends HTMLElement {
     #shadow;
-    #data; 
-
     constructor(){
         super();
         this.#shadow = this.attachShadow({mode: 'open'});
-        this.#data = null;
-        //this.shadowRoot.appendChild(libbil_module.content.cloneNode(true));
     }
 
     connectedCallback(){
-        const tpl = this.querySelector('template');
-        console.log(`Here ${tpl}`);
-        if(tpl){
-            try{
-                this.#data = JSON.parse(tpl.content.textContent.trim());
-            }catch(ex){
-                console.error("Invalid JSON in <tempalte>",ex);
-                this.#data = null;
-            }
-        }
-
-        this.render();
+        this.loadData();
     }
 
-    render(){
+    async loadData(){
+        try{
+			const response = await fetch("/data/routes.json");
+			if(!response.ok){
+				throw new Error("HTTP error" + response.status);
+			}
+			var d = await response.json()
+            this.render(d);
+		} catch(err) {
+            console.error("Error!", err);
+		}
+    }
+
+    render(data){
         this.#shadow.innerHTML =`
         <style>
             section{
@@ -64,7 +62,7 @@ class libbilModule extends HTMLElement {
             }
         </style>
         <section>
-        ${this.#data.routes.map(r =>
+        ${data.routes.map(r =>
             `<article>
                 <header>
                     <a  href="${r.href}/index.html">

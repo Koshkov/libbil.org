@@ -1,6 +1,7 @@
 {
     "routes" : [
-        { "title": "Shelflister", "href": "shelflister", "desc": "Learn how to order LC Callnumbers with this simple game!" },
-        { "title": "Cutter", "href": "cutter", "desc": "Learn how to Cutter words using random last names! (in progress)" }
+        { "title": "libsearch", "href": "libsearch", "desc": "Libguide search engine" },
+        { "title": "shelflister", "href": "shelflister", "desc": "Learn how to order LC Callnumbers with this simple game!" },
+        { "title": "cutter", "href": "cutter", "desc": "Learn how to Cutter words using random last names! (in progress)" }
     ]
 }

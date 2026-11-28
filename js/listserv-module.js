@@ -5,35 +5,26 @@ class listservModule extends HTMLElement {
     constructor(){
         super();
         this.#shadow = this.attachShadow({mode: 'open'});
-        this.#data = null;
-        //this.shadowRoot.appendChild(libbil_module.content.cloneNode(true));
     }
 
-    async connectedCallback(){
-		try{
-			const response = await fetch("../data/listservs.json");
+    connectedCallback(){
+        this.loadData();
+    }
+
+    async loadData(){
+        try{
+			const response = await fetch("/data/listserv.json");
 			if(!response.ok){
 				throw new Error("HTTP error" + response.status);
 			}
-			this.#data = await reponse.json()
+			var d = await response.json()
+            this.render(d);
 		} catch(err) {
-			this.#data = null;
+            console.error("Error!", err);
 		}
-		/*
-        const tpl = this.querySelector('template');
-        console.log(`Here ${tpl}`);
-        if(tpl){
-            try{
-                this.#data = JSON.parse(tpl.content.textContent.trim());
-            }catch(ex){
-                console.error("Invalid JSON in <template>",ex);
-                this.#data = null;
-            }
-        }*/
-        this.render();
     }
 
-    render(){
+    render(data){
         this.#shadow.innerHTML =`
         <style>
             section{
@@ -66,7 +57,7 @@ class listservModule extends HTMLElement {
 		<header>
 			<h2>listservs</h2>
 		</header>
-        ${this.#data.listservs.map(l =>
+        ${data.listservs.map(l =>
             `<p><a href="${l.url}">${l.owner}</a></p>`
         ).join('')}
         </section>
