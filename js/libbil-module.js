@@ -29,6 +29,7 @@ class libbilModule extends HTMLElement {
                 display: grid;
                 grid-template-columns: 1fr 1fr 1fr;
                 grid-column-gap: 1em;
+                grid-row-gap: 1em;
                 margin: 1em;
 
                 p{ margin: 0.5em;}

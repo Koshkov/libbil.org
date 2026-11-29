@@ -1,8 +1,3 @@
-<!--
-RSS Sources:
-https://partnershipjobs.ca/wpjobboard/xml/rss/?filter=active
-https://www.on.jobbank.gc.ca/jobsearch/feed/jobSearchRSSfeed?fage=2&fcid=8072&term=library+technician&sort=D&rows=100
--->
 <!DOCTYPE HTML>
 <html lang="en">
 <head>
@@ -15,31 +10,11 @@ https://www.on.jobbank.gc.ca/jobsearch/feed/jobSearchRSSfeed?fage=2&fcid=8072&te
         <h1>Job Board</h1>
     </header>
     <main>
-        <script>
-        async function fetchRSSFeed() {
-            //'Access-Control-Allow-Origin', 'http://partnershipjobs.ca'
-            //var url ="https://www.on.jobbank.gc.ca/jobsearch/feed/jobSearchRSSfeed?fage=2&fcid=8072&term=library+technician&sort=D&rows=100"
-
-            const proxyUrl = 'https://cors-anywhere.herokuapp.com/corsdemo';
-            var url = "https://partnershipjobs.ca/wpjobboard/xml/rss/?filter=active";
-            const response = await fetch(`${proxyUrl}?url=${encodeURIComponent(url)}`);
-
-            try {
-                const response = await fetch(url);
-                if (!response.ok) {
-                    throw new Error(`HTTP error! status: ${response.status}`);
-                }
-                const rssText = await response.text();
-                console.log(rssText); // Output raw XML text
-            } catch (error) {
-                console.error('Error fetching RSS feed:', error);
-            }
-        }
-        fetchRSSFeed();
-    </script>
+       <jobboard-module></jobboard-module> 
     </main>
     <footer>
         <script src="../js/library.mjs"></script>
+        <script src="js/jobboard-module.js"></script>
         Copyleft 2026
     </footer>
 </body>
