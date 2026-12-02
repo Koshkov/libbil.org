@@ -12,7 +12,7 @@ class jobboardModule extends HTMLElement {
     }
 
     async loadData(){
-
+        this.loading();
         try{
             const response = await fetch("https://api.libbil.org/graphql", {
                 method: "POST",
@@ -28,17 +28,31 @@ class jobboardModule extends HTMLElement {
 			var d = await response.json()
             this.render(d.data);
 		} catch(err) {
-            console.error("Error!", err);
+            console.error("Error fetching data!", err);
 		}
+    }
+
+    loading(){
+        this.#shadow.innerHTML =`
+        <style>
+            progress{
+            }
+        </style>
+        <progress></progress>
+        `;
     }
 
     render(data){
         this.#shadow.innerHTML =`
         <style>
-
             section{
                 max-height: 35vw;
                 overflow-y: auto;
+                scrollbar-color: black white;
+                scrollbar-width: thin;
+                scrollbar-gutter: stable both-edges;
+                border: solid black 0.25em;
+                border-radius: 0.25em;
             }
 
             article{
@@ -51,36 +65,32 @@ class jobboardModule extends HTMLElement {
 				transition: ease-in-out 0.5s;
 				margin: 1em;
 
-                p{ margin: 0.5em;}
-                h2{ margin: 0em; }
-
-               a{
-                    text-decoration: none;
-                    color: var(--foreground);
-                }
-
                 header{
                     padding: 0.25em;
                     border-bottom: var(--border);
                     background-color: var(--primary);
                 }
+
+                p{ margin: 0.5em;}
+                h2{ margin: 0em; }
+                a{ color: var(--foreground); }
             }
         </style>
         <section>
 		${data.postings.map(l =>
             `
-        <article>
-        <header>
-            <a href="${l.url}" target="_blank">
-                <h2>${l.title}</h2>
-            </a>
-		</header>
-            <p>${l.description}</p>
-        </article>
+            <article>
+                <header>
+                    <h2>${l.title}</h2>
+                </header>
+                <p><strong>Description:</strong> ${l.description}...</p>
+                <p><a href="${l.url}" target="_blank">Read more</a></p>
+            </article>
             `
         ).join('')}
         </section>
         `;
     }
 }
+
 customElements.define('jobboard-module', jobboardModule)

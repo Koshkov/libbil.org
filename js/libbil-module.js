@@ -18,7 +18,7 @@ class libbilModule extends HTMLElement {
 			var d = await response.json()
             this.render(d);
 		} catch(err) {
-            console.error("Error!", err);
+            console.error("Error fetching data!", err);
 		}
     }
 
@@ -66,7 +66,7 @@ class libbilModule extends HTMLElement {
         ${data.routes.map(r =>
             `<article>
                 <header>
-                    <a  href="${r.href}/index.html">
+                    <a  href="/module/${r.href}/index.html">
                         <h2>${r.title}</h2>
                     </a>
                 </header>
