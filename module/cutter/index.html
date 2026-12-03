@@ -1,27 +1,29 @@
 <!DOCTYPE HTML>
 <html lang="en">
-<head>
-    <title>Shelflister</title>
-    <link rel="stylesheet" href="/css/style.css" type="text/css" />
-</head>
-<body>
-    <header>
-        <h1>Cutter</h1>
-    </header>
-    <main>
-        <section id="cutter_name">
-            <script></script>
-        </section>
-        <section class="game_control">
-            <button onclick="location.reload()">New Name!</button>
-            <button onclick="solve()">Solve!</button>
-            <button onclick="check()">Check!</button>
-        </section>
-    </main>
-    <footer>
-        <script src="/js/library.mjs"></script>
-        <script src="js/logic.js"></script>
-        Copyleft 2026
-    </footer>
-</body>
+    <head>
+        <title>cutter</title>
+        <meta charset="UTF-8"/>
+        <meta name="description" content="Learn to Cutter last names." />
+        <meta name="author" content="Mathieu Landretti"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" type="text/css" href="/css/style.css" />
+        <script src="/js/library.mjs" type="text/javascript" defer></script>
+		<script src="/js/site-footer.js" type="text/javascript" defer></script>
+		<script src="/js/site-header.js" type="text/javascript" defer></script>
+        <script src="js/logic.js" type="text/javascript" defer></script>
+    </head>
+    <body>
+        <site-header></site-header>
+        <main>
+            <section id="cutter_name">
+                <script></script>
+            </section>
+            <section class="game_control">
+                <button onclick="location.reload()">New Name!</button>
+                <button onclick="solve()">Solve!</button>
+                <button onclick="check()">Check!</button>
+            </section>
+        </main>
+        <site-footer></site-footer>
+    </body>
 </html>

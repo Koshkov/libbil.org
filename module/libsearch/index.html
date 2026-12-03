@@ -1,26 +1,22 @@
-
-
-<!DOCTYPE html>
-<html>
+<!DOCTYPE HTML>
+<html lang="en">
     <head>
         <title>libsearch</title>
         <meta charset="UTF-8"/>
-        <meta name="description" content="Free ILS learning" />
+        <meta name="description" content="Libguide search engine." />
         <meta name="author" content="Mathieu Landretti"/>
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <link rel="stylesheet" type="text/css" href="/css/style.css" />
+        <script src="/js/library.mjs" type="text/javascript" defer></script>
+		<script src="/js/site-footer.js" type="text/javascript" defer></script>
+		<script src="/js/site-header.js" type="text/javascript" defer></script>
+		<script src="js/searchbar-module.js" type="text/javascript" defer></script>
     </head>
-    <body class="libsearch">
-        <header>
-            <h1>libsearch</h1>
-        </header>
+    <body >
+        <site-header></site-header>
         <main>
-            <script async src="https://cse.google.com/cse.js?cx=35c011ac10f24499a"></script>
-            <div class="gcse-searchbox"></div>
-            <div class="gcse-searchresults"></div>
+           <searchbar-module></searchbar-module> 
         </main>
-        <footer>
-            Copyleft 2026
-        </footer>
+        <site-footer></site-footer>
     </body>
 </html>

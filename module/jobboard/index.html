@@ -1,20 +1,22 @@
 <!DOCTYPE HTML>
 <html lang="en">
     <head>
-        <title>jobboard</title>
-        <link rel="stylesheet" href="/css/style.css" type="text/css" />
+        <title>job board</title>
+        <meta charset="UTF-8"/>
+        <meta name="description" content="Job listings from several job boards." />
+        <meta name="author" content="Mathieu Landretti"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" type="text/css" href="/css/style.css" />
+        <script src="/js/library.mjs" type="text/javascript" defer></script>
+		<script src="/js/site-footer.js" type="text/javascript" defer></script>
+		<script src="/js/site-header.js" type="text/javascript" defer></script>
+        <script src="js/jobboard-module.js" type="text/javascript" defer></script>
     </head>
     <body>
-        <header>
-            <h1>Job Board</h1>
-        </header>
+        <site-header></site-header>
         <main>
             <jobboard-module></jobboard-module> 
         </main>
-        <footer>
-            <script src="/js/library.mjs"></script>
-            <script src="js/jobboard-module.js"></script>
-            Copyleft 2026
-        </footer>
+        <site-footer></site-footer>
     </body>
 </html>

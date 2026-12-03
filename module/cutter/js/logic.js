@@ -1,6 +1,4 @@
 
-// State management
-// It makes more sense to save this as a JSON list.
 let names = [
     "Anderson","Adams","Andretti",
     "Bard","Bartley",
@@ -22,21 +20,6 @@ let names = [
     "Yves",
     "Zimmerman"
 ];
-/*
-class State {
-    constructor(name){
-        this.name = name;
-        this.name = names[genRandomInt(0,names.length)];
-    }
-
-    function write(){}
-
-    function check(){}
-
-    function solve(){
-        getCutter(name,1);
-    }
-}*/
 
 let name = "";
 

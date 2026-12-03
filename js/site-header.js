@@ -5,7 +5,6 @@ class siteHeader extends HTMLElement {
     constructor(){
         super();
         this.#shadow = this.attachShadow({mode: 'open'});
-		//this.#title = this.getAttribute("title");
 		this.#title = document.title;
     }
 	connectedCallback(){
@@ -27,6 +26,5 @@ class siteHeader extends HTMLElement {
 	`;
 	}
 }
+
 customElements.define('site-header',siteHeader)
-
-
