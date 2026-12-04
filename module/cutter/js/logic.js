@@ -22,18 +22,23 @@ let names = [
 ];
 
 let name = "";
+let cutter = "" ;
+var s = false;
 
 function initName(){
     name = names[genRandomInt(0,names.length)];
+    cutter = getCutter(name,1);
 }
 
 function write(){
-    var cutter = document.getElementById("cutter_name");
-    cutter.innerHTML = "<p>"+name+" <input placeholder='A00' maxlength=3 type='text'  id='cutter' required></p>";
+    document.getElementById("cutter_name").innerHTML = (s) ?
+        "<p>"+name+" "+cutter+"</p>" :
+        "<p>"+name+" <input placeholder='A00' maxlength=3 type='text'  id='cutter' required></p>";
 }
 
 function solve(){
-    getCutter(name,1);
+    s = true;
+    write();
 }
 
 function check(){}

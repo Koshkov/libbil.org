@@ -107,7 +107,6 @@ function getCutter(last_name, expand){
         cutter += cutterExpansion(last_name.charAt(i+2));
         i++;
     }
-    console.log(cutter);
     return cutter;
     //Q,S
 }

@@ -18,6 +18,11 @@ HTML/CSS/JavaScript without needing to learn a specific framework. Learning
 to use web components will also teach students some fundamentals of object 
 oriented programming.
 
+Finally, there is a very practical reason that I have decided not to use any
+server side languages and that has to do with cost. Serving static webpages is
+no practically free. This website is served using Cloudflare Pages which comes
+with a SSL certificate, DDoS protection, and CDN for free. You can't beat that.
+
 ## Contributing a module
 
 To contribute a libbil module, create a project with the following folder 
@@ -44,8 +49,8 @@ Your `index.html` file should  be structured as follows:
         <meta name="author" content="{Author}"/>
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <link rel="stylesheet" type="text/css" href="/css/style.css" />
-		<script src="js/site-footer.js" type="text/javascript" defer></script>
-		<script src="js/site-header.js" type="text/javascript" defer></script>
+        <script src="js/site-footer.js" type="text/javascript" defer></script>
+        <script src="js/site-header.js" type="text/javascript" defer></script>
         <!-- Load additional scripts with the defer attribute  -->
     </head>
     <body>
@@ -57,7 +62,6 @@ Your `index.html` file should  be structured as follows:
     </body>
 </html>
 ```
-
 ## Creating a Custom Component
 
 This project uses web components to create portable/custom elements that can
